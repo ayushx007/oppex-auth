@@ -1,0 +1,72 @@
+# =========================
+# Global / OS Files
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+tmp/
+temp/
+
+# =========================
+# IDE & Editors
+# =========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+.classpath
+.project
+.settings/
+
+# =========================
+# Frontend (React/Node)
+# =========================
+# Dependencies
+node_modules/
+
+# Build Outputs
+dist/
+build/
+
+# Environment Variables (Keep these secret!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Backend (Java/Quarkus)
+# =========================
+# Maven Build Output
+target/
+
+# Compiled classes (if not in target)
+*.class
+
+# Package Files (if not in target)
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Quarkus specific
+.quarkus/
+
+# =========================
+# AWS / Deployment Keys
+# =========================
+# Safety net to ensure you never accidentally commit your key
+*.pem
+*.cer
+*.crt
+aws-keys.txt
+backend.log
